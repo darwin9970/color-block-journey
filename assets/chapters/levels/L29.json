@@ -1,0 +1,99 @@
+{
+  "id": "L29",
+  "chapter": 4,
+  "index": 29,
+  "name": "合体",
+  "theme": "starry",
+  "size": [
+    5,
+    5
+  ],
+  "par": 4,
+  "blocks": [
+    {
+      "id": "b_pink",
+      "color": "pink",
+      "cell": [
+        0,
+        0
+      ],
+      "type": "linked",
+      "linkGroup": "g1"
+    },
+    {
+      "id": "b_mint",
+      "color": "mint",
+      "cell": [
+        0,
+        1
+      ],
+      "type": "linked",
+      "linkGroup": "g1"
+    },
+    {
+      "id": "b_butter",
+      "color": "butter",
+      "cell": [
+        0,
+        3
+      ],
+      "type": "linked",
+      "linkGroup": "g2"
+    },
+    {
+      "id": "b_sky",
+      "color": "sky",
+      "cell": [
+        0,
+        4
+      ],
+      "type": "linked",
+      "linkGroup": "g2"
+    }
+  ],
+  "threads": [],
+  "slots": [
+    {
+      "id": "s_pink",
+      "cell": [
+        4,
+        3
+      ],
+      "accepts": "pink"
+    },
+    {
+      "id": "s_mint",
+      "cell": [
+        4,
+        4
+      ],
+      "accepts": "mint"
+    },
+    {
+      "id": "s_butter",
+      "cell": [
+        4,
+        0
+      ],
+      "accepts": "butter"
+    },
+    {
+      "id": "s_sky",
+      "cell": [
+        4,
+        1
+      ],
+      "accepts": "sky"
+    }
+  ],
+  "walls": [
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      0
+    ]
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "L14",
+  "chapter": 2,
+  "index": 14,
+  "name": "逆推",
+  "theme": "strawberry",
+  "size": [
+    5,
+    6
+  ],
+  "par": 8,
+  "blocks": [
+    {
+      "id": "b_pink",
+      "color": "pink",
+      "cell": [
+        2,
+        5
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_mint",
+      "color": "mint",
+      "cell": [
+        2,
+        4
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_butter",
+      "color": "butter",
+      "cell": [
+        2,
+        3
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_lav",
+      "color": "lav",
+      "cell": [
+        2,
+        2
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_sky",
+      "color": "sky",
+      "cell": [
+        2,
+        1
+      ],
+      "type": "normal"
+    }
+  ],
+  "threads": [],
+  "slots": [
+    {
+      "id": "s_sky",
+      "cell": [
+        0,
+        1
+      ],
+      "accepts": "sky"
+    },
+    {
+      "id": "s_lav",
+      "cell": [
+        4,
+        1
+      ],
+      "accepts": "lav"
+    },
+    {
+      "id": "s_butter",
+      "cell": [
+        0,
+        3
+      ],
+      "accepts": "butter"
+    },
+    {
+      "id": "s_mint",
+      "cell": [
+        4,
+        3
+      ],
+      "accepts": "mint"
+    },
+    {
+      "id": "s_pink",
+      "cell": [
+        3,
+        0
+      ],
+      "accepts": "pink"
+    }
+  ],
+  "walls": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      5
+    ]
+  ]
+}

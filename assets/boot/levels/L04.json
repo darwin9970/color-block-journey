@@ -1,0 +1,101 @@
+{
+  "id": "L04",
+  "chapter": 1,
+  "index": 4,
+  "name": "拉住",
+  "theme": "daisy",
+  "size": [
+    4,
+    4
+  ],
+  "par": 4,
+  "tutorial": "L04",
+  "blocks": [
+    {
+      "id": "b_pink",
+      "color": "pink",
+      "cell": [
+        0,
+        0
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_butter",
+      "color": "butter",
+      "cell": [
+        3,
+        1
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_mint",
+      "color": "mint",
+      "cell": [
+        3,
+        3
+      ],
+      "type": "normal"
+    }
+  ],
+  "threads": [
+    {
+      "id": "t1",
+      "color": "pink",
+      "style": "single",
+      "through": [
+        "b_pink",
+        "b_butter"
+      ],
+      "bends": {
+        "0": [
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "t2",
+      "color": "mint",
+      "style": "single",
+      "through": [
+        "b_pink",
+        "b_mint"
+      ],
+      "bends": {
+        "0": [
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "slots": [],
+  "walls": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ]
+}

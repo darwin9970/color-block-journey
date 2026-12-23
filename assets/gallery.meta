@@ -1,0 +1,17 @@
+{
+  "ver": "1.0.9",
+  "importer": "directory",
+  "imported": true,
+  "uuid": "2ec63a45-1f85-4c43-918f-62d6dc78d0ef",
+  "files": [],
+  "subMetas": {},
+  "userData": {
+    "isBundle": true,
+    "bundleName": "gallery",
+    "priority": 1,
+    "compressionType": {
+      "wechatgame": "subpackage",
+      "bytedance-mini-game": "subpackage"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "ver": "1.0.35",
+  "importer": "image",
+  "imported": true,
+  "uuid": "2129b961-1e12-475d-8513-5169b61768cc",
+  "files": [
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "2129b961-1e12-475d-8513-5169b61768cc@6c48a",
+      "name": "texture",
+      "displayName": "texture",
+      "id": "6c48a",
+      "ver": "1.0.29",
+      "imported": true,
+      "files": [],
+      "subMetas": {},
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "imageUuidOrDatabaseUri": "2129b961-1e12-475d-8513-5169b61768cc"
+      }
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "2129b961-1e12-475d-8513-5169b61768cc@f9941",
+      "name": "spriteFrame",
+      "displayName": "spriteFrame",
+      "id": "f9941",
+      "ver": "1.0.15",
+      "imported": true,
+      "files": [],
+      "subMetas": {},
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 512,
+        "height": 512,
+        "rawWidth": 512,
+        "rawHeight": 512,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "imageUuidOrDatabaseUri": "2129b961-1e12-475d-8513-5169b61768cc@6c48a"
+      }
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "hasAlpha": true,
+    "visible": true,
+    "redirect": "2129b961-1e12-475d-8513-5169b61768cc@f9941"
+  }
+}

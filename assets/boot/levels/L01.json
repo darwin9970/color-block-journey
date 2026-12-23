@@ -1,0 +1,75 @@
+{
+  "id": "L01",
+  "chapter": 1,
+  "index": 1,
+  "name": "初捻",
+  "theme": "daisy",
+  "size": [
+    3,
+    3
+  ],
+  "par": 2,
+  "tutorial": "L01",
+  "blocks": [
+    {
+      "id": "b_pink",
+      "color": "pink",
+      "cell": [
+        0,
+        0
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_mint",
+      "color": "mint",
+      "cell": [
+        2,
+        0
+      ],
+      "type": "normal"
+    }
+  ],
+  "threads": [
+    {
+      "id": "t1",
+      "color": "pink",
+      "style": "single",
+      "through": [
+        "b_pink",
+        "b_mint"
+      ],
+      "bends": {
+        "0": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  "slots": [],
+  "walls": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      2
+    ]
+  ]
+}

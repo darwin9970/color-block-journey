@@ -1,0 +1,171 @@
+{
+  "id": "L23",
+  "chapter": 3,
+  "index": 23,
+  "name": "固定桩",
+  "theme": "butterfly",
+  "size": [
+    6,
+    6
+  ],
+  "par": 9,
+  "blocks": [
+    {
+      "id": "b_a1",
+      "color": "lav",
+      "cell": [
+        2,
+        2
+      ],
+      "type": "anchor"
+    },
+    {
+      "id": "b_a2",
+      "color": "lav",
+      "cell": [
+        3,
+        3
+      ],
+      "type": "anchor"
+    },
+    {
+      "id": "b_pink",
+      "color": "pink",
+      "cell": [
+        0,
+        0
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_mint",
+      "color": "mint",
+      "cell": [
+        5,
+        1
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_sky",
+      "color": "sky",
+      "cell": [
+        1,
+        5
+      ],
+      "type": "normal"
+    }
+  ],
+  "threads": [
+    {
+      "id": "t1",
+      "color": "pink",
+      "style": "single",
+      "through": [
+        "b_pink",
+        "b_a2"
+      ],
+      "bends": {
+        "0": [
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "t2",
+      "color": "sky",
+      "style": "single",
+      "through": [
+        "b_mint",
+        "b_sky"
+      ],
+      "bends": {
+        "0": [
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "slots": [
+    {
+      "id": "s_pink",
+      "cell": [
+        5,
+        5
+      ],
+      "accepts": "pink"
+    },
+    {
+      "id": "s_mint",
+      "cell": [
+        0,
+        5
+      ],
+      "accepts": "mint"
+    },
+    {
+      "id": "s_sky",
+      "cell": [
+        5,
+        0
+      ],
+      "accepts": "sky"
+    }
+  ],
+  "walls": [
+    [
+      4,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      5,
+      2
+    ]
+  ]
+}

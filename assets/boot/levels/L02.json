@@ -1,0 +1,79 @@
+{
+  "id": "L02",
+  "chapter": 1,
+  "index": 2,
+  "name": "松线",
+  "theme": "daisy",
+  "size": [
+    3,
+    3
+  ],
+  "par": 3,
+  "tutorial": "L02",
+  "blocks": [
+    {
+      "id": "b_pink",
+      "color": "pink",
+      "cell": [
+        0,
+        0
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_butter",
+      "color": "butter",
+      "cell": [
+        2,
+        2
+      ],
+      "type": "normal"
+    }
+  ],
+  "threads": [
+    {
+      "id": "t1",
+      "color": "butter",
+      "style": "single",
+      "through": [
+        "b_pink",
+        "b_butter"
+      ],
+      "bends": {
+        "0": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "slots": [],
+  "walls": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "L22",
+  "chapter": 3,
+  "index": 22,
+  "name": "蝶翼",
+  "theme": "butterfly",
+  "size": [
+    5,
+    5
+  ],
+  "par": 7,
+  "blocks": [
+    {
+      "id": "b_pink",
+      "color": "pink",
+      "cell": [
+        0,
+        0
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_sky",
+      "color": "sky",
+      "cell": [
+        4,
+        1
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_cream",
+      "color": "cream",
+      "cell": [
+        1,
+        4
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_anchor",
+      "color": "lav",
+      "cell": [
+        2,
+        2
+      ],
+      "type": "anchor"
+    }
+  ],
+  "threads": [
+    {
+      "id": "t1",
+      "color": "pink",
+      "style": "single",
+      "through": [
+        "b_pink",
+        "b_sky"
+      ],
+      "bends": {
+        "0": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "t2",
+      "color": "lav",
+      "style": "single",
+      "through": [
+        "b_cream",
+        "b_anchor"
+      ],
+      "bends": {
+        "0": [
+          [
+            3,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "slots": [
+    {
+      "id": "s_pink",
+      "cell": [
+        4,
+        3
+      ],
+      "accepts": "pink"
+    },
+    {
+      "id": "s_sky",
+      "cell": [
+        4,
+        4
+      ],
+      "accepts": "sky"
+    },
+    {
+      "id": "s_cream",
+      "cell": [
+        3,
+        4
+      ],
+      "accepts": "cream"
+    }
+  ],
+  "walls": [
+    [
+      1,
+      3
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ]
+}

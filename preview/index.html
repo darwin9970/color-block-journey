@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>色块织旅 · Color Block Journey</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="/preview/style.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <audio data-bgm-audio data-bgm-enabled="true" loop preload="auto" style="display: none"></audio>
+
+      <!-- 1. Startup / Loading Screen -->
+      <section data-screen="startup" class="screen screen-startup active">
+        <div class="startup-card">
+          <div class="startup-yarn-mark"><svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#yarn"></use></svg></div>
+          <h1 class="brand-title">色块织旅</h1>
+          <p class="startup-sub">把缠绕的毛线理顺，把散落的色块送回原位</p>
+        </div>
+      </section>
+
+      <!-- 2. Main Screen -->
+      <section data-screen="main" class="screen screen-main">
+        <header class="main-header">
+          <div class="main-brand">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#yarn"></use></svg>
+            <h1 class="brand-title">色块织旅</h1>
+          </div>
+          <button type="button" class="btn-icon main-settings" data-nav="settings"
+            data-main-btn="settings" data-action="settings" aria-label="设置">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#gear"></use></svg>
+          </button>
+        </header>
+
+        <div class="main-content">
+          <div class="tapestry-preview-card">
+            <div class="tapestry-thumb-wrap" data-tapestry-preview data-main-weave>
+              <img class="tapestry-thumb-img" data-main-tapestry-img alt="当前章节织画" />
+              <div class="tapestry-thumb-veil" data-main-tapestry-veil></div>
+            </div>
+
+            <div class="tapestry-preview-meta">
+              <p class="chapter-subtitle" data-main-chapter>第 1 章 · 毛线初醒</p>
+              <strong class="tapestry-preview-name" data-main-tapestry-name>小雏菊</strong>
+              <span class="tapestry-preview-stat" data-main-tapestry-stat>收集 0% (0 / 8)</span>
+              <div class="chapter-progress-bar" role="group" aria-label="章节进度">
+                <button type="button" class="progress-segment" data-chapter-segment="1"
+                  data-completed="false" aria-label="第 1 章"></button>
+                <button type="button" class="progress-segment" data-chapter-segment="2"
+                  data-completed="false" aria-label="第 2 章"></button>
+                <button type="button" class="progress-segment" data-chapter-segment="3"
+                  data-completed="false" aria-label="第 3 章"></button>
+                <button type="button" class="progress-segment" data-chapter-segment="4"
+                  data-completed="false" aria-label="第 4 章"></button>
+                <button type="button" class="progress-segment" data-chapter-segment="5"
+                  data-completed="false" aria-label="第 5 章"></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="main-actions">
+            <button type="button" class="btn-primary btn-continue" data-main-btn="continue"
+              data-action="continue" data-cta="primary">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#play"></use></svg>
+              <span data-button-label>继续 · 第 1 关</span>
+              <svg class="icon icon-trailing" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#next"></use></svg>
+            </button>
+
+            <div class="main-circle-row">
+              <button type="button" class="btn-circle" data-nav="level-select"
+                data-main-btn="level-select" data-action="level-select" aria-label="关卡选择">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#grid"></use></svg>
+                <span class="circle-label">选关</span>
+              </button>
+              <button type="button" class="btn-circle" data-nav="daily" data-main-btn="daily"
+                data-action="daily">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#calendar"></use></svg>
+                <span class="circle-label" data-button-label>每日</span>
+                <span class="daily-red-dot" data-daily-dot data-dot data-unread="true" data-visible="true"></span>
+              </button>
+              <button type="button" class="btn-circle" data-nav="gallery" data-main-btn="gallery"
+                data-action="gallery" aria-label="织画图鉴">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#gallery"></use></svg>
+                <span class="circle-label">图鉴</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <footer class="main-footer" data-main-footer>总星数 0 / 120　·　已织 0 / 5 幅</footer>
+      </section>
+
+      <!-- 3. Level Select Screen -->
+      <section data-screen="level-select" class="screen screen-level-select">
+        <header class="top-nav-bar">
+          <button
+            type="button"
+            class="btn-icon"
+            data-nav="back"
+            data-action="back"
+            aria-label="返回"
+          >
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#back"></use></svg> <span>返回</span>
+          </button>
+          <div class="top-nav-title" data-ls-chapter-title>第 1 章 · 毛线初醒</div>
+          <div class="top-nav-stars" data-ls-total-stars>★ 0</div>
+        </header>
+
+        <div class="capsule-row" role="group" aria-label="章节选择">
+          <button type="button" class="capsule-btn" data-chapter-capsule="1" data-chapter-tab="1" data-chapter="1">Ⅰ</button>
+          <button type="button" class="capsule-btn" data-chapter-capsule="2" data-chapter-tab="2" data-chapter="2">Ⅱ</button>
+          <button type="button" class="capsule-btn" data-chapter-capsule="3" data-chapter-tab="3" data-chapter="3">Ⅲ</button>
+          <button type="button" class="capsule-btn" data-chapter-capsule="4" data-chapter-tab="4" data-chapter="4">Ⅳ</button>
+          <button type="button" class="capsule-btn" data-chapter-capsule="5" data-chapter-tab="5" data-chapter="5">Ⅴ</button>
+        </div>
+
+        <div class="ls-chapter-panel">
+          <div class="ls-tapestry-strip">
+            <img class="ls-tapestry-thumb" data-ls-tapestry-img alt="本章织画" />
+            <div class="ls-tapestry-info">
+              <span class="ls-tapestry-kicker">本章织画</span>
+              <strong class="ls-tapestry-title" data-ls-tapestry-name>小雏菊</strong>
+              <span class="ls-tapestry-shards" data-ls-tapestry-shards>0 / 8 块就位</span>
+            </div>
+          </div>
+          <div class="level-grid" data-level-grid></div>
+        </div>
+
+        <p class="ls-swipe-hint">向左滑动切换下一章　·　向右滑动切换上一章</p>
+      </section>
+
+      <!-- 4. In-Game Screen -->
+      <section
+        data-screen="game"
+        class="screen screen-game"
+        data-level-id="L01"
+        data-placed-count="0"
+        data-knot-count="0"
+        data-colorblind="false"
+        data-left-handed="false"
+        data-hint-count="0"
+      >
+        <header class="game-hud-top" data-hud-top>
+          <button
+            type="button"
+            class="btn-hud-pause"
+            data-hud-btn="pause"
+            aria-label="暂停"
+          >
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#pause"></use></svg>
+            <span>暂停</span>
+          </button>
+
+          <div class="game-title-group">
+            <div class="game-level-title" data-game-level-title>L01 · 初捻</div>
+            <div class="game-chapter-label" data-game-chapter-label>第 1 章 · 毛线初醒</div>
+          </div>
+
+          <div class="game-steps-box">
+            <span class="steps-label">步数</span>
+            <span class="steps-value" data-steps="0" data-steps-display>0</span>
+          </div>
+        </header>
+
+        <div class="placement-strip" data-placement-strip>
+          <span class="placement-label" data-placement-label>就位 0 / 0</span>
+          <div class="placement-squares" data-placement-squares></div>
+        </div>
+
+        <div class="board-stage" data-board-stage>
+          <div class="board-frame" data-board-frame>
+            <canvas data-board-canvas data-cols="4" data-rows="4"></canvas>
+          </div>
+
+          <!-- Non-blocking Tutorial Overlay -->
+          <div class="tutorial-overlay" data-tutorial-box style="display: none">
+            <img
+              class="tutorial-finger"
+              data-tutorial-finger
+              src="/assets/boot/textures/finger_hint.png"
+              alt=""
+              style="display: none"
+            />
+            <div class="tutorial-caption" data-tutorial-caption></div>
+          </div>
+
+          <!-- Non-blocking Idle / Stuck Hint Bubble -->
+          <div
+            class="idle-hint-bubble"
+            data-idle-bubble
+            data-idle-hint
+            data-hint-bubble
+            style="display: none"
+          >
+            试着点击提示可看下一步（不消耗步数）
+          </div>
+        </div>
+
+        <div class="game-hud-bottom" data-hud-bottom>
+          <button type="button" class="btn-hud-tool" data-hud-btn="undo">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#undo"></use></svg> <span>撤销</span>
+          </button>
+          <button
+            type="button"
+            class="btn-hud-tool btn-hud-hint"
+            data-hud-btn="hint"
+            data-cooldown="false"
+          >
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#hint"></use></svg>
+            <span>提示</span>
+          </button>
+          <button type="button" class="btn-hud-tool" data-hud-btn="reset">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#reset"></use></svg> <span>重置</span>
+          </button>
+        </div>
+
+        <p class="game-footer-tip">拖动色块 · 解开红结 · 送进同色凹槽</p>
+      </section>
+
+      <!-- 5. Pause Overlay -->
+      <section data-screen="pause" class="screen screen-pause" data-pause-mask>
+        <div class="pause-card" data-pause-card>
+          <div class="modal-emblem"><svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#pause"></use></svg></div>
+          <h2 class="modal-title">已暂停</h2>
+          <p class="pause-subtitle" data-pause-subtitle>L01 · 初捻　步数 0</p>
+
+          <div class="pause-actions">
+            <button
+              type="button"
+              class="btn-primary"
+              data-pause-btn="resume"
+              data-action="resume"
+              data-btn="resume"
+            >
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#play"></use></svg>
+              <span data-button-label>继续游戏</span>
+            </button>
+            <button
+              type="button"
+              class="btn-secondary"
+              data-pause-btn="restart"
+              data-action="restart"
+              data-btn="restart"
+            >
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#reset"></use></svg>
+              <span data-button-label>重开本关</span>
+            </button>
+            <button
+              type="button"
+              class="btn-secondary"
+              data-pause-btn="audio"
+              data-action="toggle-audio"
+            >
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#sound"></use></svg>
+              <span data-button-label>音效 / 震动：开</span>
+            </button>
+            <button
+              type="button"
+              class="btn-ghost"
+              data-pause-btn="quit"
+              data-action="quit"
+              data-btn="quit"
+            >
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#exit"></use></svg>
+              <span data-button-label>退出关卡</span>
+            </button>
+          </div>
+          <p class="pause-hint">点击遮罩空白处也可继续</p>
+        </div>
+      </section>
+
+      <!-- 6. Result / Victory Screen -->
+      <section data-screen="result" class="screen screen-result" data-stars="3">
+        <div class="result-layout">
+          <header class="result-heading">
+            <p class="result-chapter" data-result-chapter>第 1 章 · 毛线初醒</p>
+            <h2 class="result-hero">织好了</h2>
+            <p class="result-subtitle" data-result-subtitle>小雏菊点亮了一块碎片</p>
+            <div class="result-stars" data-result-stars role="img" aria-label="通关星级">
+              <span class="star" data-star="empty" data-lit="false" data-star-lit="false" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#star"></use></svg></span>
+              <span class="star" data-star="empty" data-lit="false" data-star-lit="false" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#star"></use></svg></span>
+              <span class="star" data-star="empty" data-lit="false" data-star-lit="false" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#star"></use></svg></span>
+            </div>
+          </header>
+
+          <div class="result-reward-tile">
+            <div class="reward-tapestry-wrap" data-reward-weave>
+              <img class="reward-tapestry-img" data-result-tapestry-img alt="本关织画" />
+            </div>
+            <div class="result-daily-emblem" aria-hidden="true">
+              <svg class="icon" focusable="false"><use href="/preview/icons.svg#calendar"></use></svg>
+            </div>
+            <div class="reward-text">
+              <strong data-result-tapestry-name>小雏菊</strong>
+              <span class="reward-badge" data-result-reward-status>织画碎片 +1</span>
+            </div>
+          </div>
+
+          <p class="visually-hidden" aria-hidden="true" data-result-par>2 步完成　最优 2 步</p>
+          <div class="result-stats-row">
+            <div class="result-stat-item">
+              <span class="stat-label">步数</span>
+              <strong class="stat-num" data-result-steps>0</strong>
+            </div>
+            <div class="result-stat-item">
+              <span class="stat-label">撤销</span>
+              <strong class="stat-num" data-result-undos>0</strong>
+            </div>
+            <div class="result-stat-item">
+              <span class="stat-label">用时</span>
+              <strong class="stat-num" data-result-time>0:00</strong>
+            </div>
+          </div>
+
+          <div class="result-actions">
+            <button type="button" class="btn-primary" data-result-btn="next"
+              data-action="next-level" data-btn="next">
+              <span data-button-label>下一关</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#next"></use></svg>
+            </button>
+            <div class="result-sub-actions">
+              <button type="button" class="btn-secondary" data-result-btn="list"
+                data-action="level-select" data-btn="level-select" aria-label="返回关卡选择">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#grid"></use></svg> <span>选关</span>
+              </button>
+              <button type="button" class="btn-secondary" data-result-btn="home" data-btn="home" aria-label="回主页">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#home"></use></svg> <span>首页</span>
+              </button>
+              <button type="button" class="btn-share" data-result-btn="share" data-action="share" data-btn="share" aria-label="分享这一步">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#share"></use></svg> <span>分享</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Share Card Modal -->
+        <div
+          class="modal-backdrop share-modal"
+          data-modal="share"
+          aria-label="分享通关"
+          role="dialog"
+          aria-modal="true"
+          style="display: none"
+        >
+          <div class="share-card" data-share-card>
+            <div class="share-card-header">
+              <strong>色块织旅</strong>
+              <span data-share-level>L01 · 初捻</span>
+            </div>
+            <canvas class="share-canvas" data-share-canvas width="280" height="190"></canvas>
+            <div class="share-card-stats" data-share-stats>3★ · 2 步完成</div>
+            <button
+              type="button"
+              class="btn-primary btn-share-close"
+              data-share-close
+              data-modal-close
+              data-btn="close"
+            >
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#close"></use></svg>
+              <span>关闭</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Tapestry Gallery Screen -->
+      <section data-screen="gallery" class="screen screen-gallery">
+        <header class="top-nav-bar">
+          <button
+            type="button"
+            class="btn-icon"
+            data-nav="back"
+            data-action="back"
+            aria-label="返回"
+          >
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#back"></use></svg> <span>返回</span>
+          </button>
+          <div class="top-nav-title">织画图鉴</div>
+          <div class="top-nav-stars" data-gallery-count>0 / 5</div>
+        </header>
+
+        <div class="gallery-grid" data-gallery-grid></div>
+        <p class="gallery-footer-note">收集织画碎片，解锁高清织画</p>
+
+        <!-- HD Tapestry Zoom Modal -->
+        <div
+          class="modal-backdrop gallery-zoom-modal"
+          data-tapestry-zoom
+          data-tapestry-modal
+          data-gallery-zoom
+          data-gallery-modal
+          data-modal="tapestryZoom"
+          aria-labelledby="tapestry-dialog-title"
+          role="dialog"
+          aria-modal="true"
+          style="display: none"
+        >
+          <div class="zoom-card">
+            <h3 class="zoom-title" id="tapestry-dialog-title" data-zoom-title>小雏菊</h3>
+            <p class="zoom-status" data-zoom-status>已完成</p>
+            <img class="zoom-img" data-zoom-img width="512" height="512" alt="织画大图" />
+            <div class="zoom-actions">
+              <button
+                type="button"
+                class="btn-primary"
+                data-tapestry-save
+                data-gallery-btn="export"
+                data-action="export-tapestry"
+                data-btn="export"
+              >
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#download"></use></svg>
+                <span>保存图片</span>
+              </button>
+              <button
+                type="button"
+                class="btn-secondary"
+                data-zoom-close
+                data-modal-close
+                data-btn="close"
+              >
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#close"></use></svg>
+                <span>关闭</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Settings Screen -->
+      <section data-screen="settings" class="screen screen-settings">
+        <header class="top-nav-bar">
+          <button
+            type="button"
+            class="btn-icon"
+            data-settings-btn="close"
+            data-nav="back"
+            data-action="close"
+            aria-label="返回"
+          >
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#back"></use></svg> <span>返回</span>
+          </button>
+          <div class="top-nav-title">设置</div>
+          <div class="top-nav-spacer"></div>
+        </header>
+
+        <div class="settings-list">
+          <div class="setting-row">
+            <div class="setting-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#music"></use></svg></div>
+            <div class="setting-info">
+              <strong>背景音乐</strong>
+              <span>织室晨 / 夜与图鉴环境音</span>
+            </div>
+            <button
+              type="button"
+              class="switch-btn"
+              role="switch"
+              aria-checked="true"
+              data-checked="true"
+              data-enabled="true"
+              data-setting="bgmEnabled"
+              data-setting-toggle="bgmEnabled"
+              data-toggle="bgm"
+              aria-label="背景音乐"
+            ></button>
+          </div>
+
+          <div class="setting-row">
+            <div class="setting-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#sound"></use></svg></div>
+            <div class="setting-info">
+              <strong>音效</strong>
+              <span>棉线摩擦与木质拨弦手感</span>
+            </div>
+            <button
+              type="button"
+              class="switch-btn"
+              role="switch"
+              aria-checked="true"
+              data-checked="true"
+              data-enabled="true"
+              data-setting="sfxEnabled"
+              data-setting-toggle="sfxEnabled"
+              data-toggle="sfx"
+              aria-label="音效"
+            ></button>
+          </div>
+
+          <div class="setting-row">
+            <div class="setting-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#vibrate"></use></svg></div>
+            <div class="setting-info">
+              <strong>震动反馈</strong>
+              <span>落位与轻触的 20ms 微震动</span>
+            </div>
+            <button
+              type="button"
+              class="switch-btn"
+              role="switch"
+              aria-checked="true"
+              data-checked="true"
+              data-enabled="true"
+              data-setting="hapticsEnabled"
+              data-setting-toggle="hapticsEnabled"
+              data-toggle="haptics"
+              aria-label="震动反馈"
+            ></button>
+          </div>
+
+          <div class="setting-row">
+            <div class="setting-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#contrast"></use></svg></div>
+            <div class="setting-info">
+              <strong>色弱模式</strong>
+              <span>为色块与凹槽叠加 6 种几何形状</span>
+            </div>
+            <button
+              type="button"
+              class="switch-btn"
+              role="switch"
+              aria-checked="false"
+              data-checked="false"
+              data-enabled="false"
+              data-setting="colorblindMode"
+              data-setting-toggle="colorblindMode"
+              data-toggle="colorblind"
+              aria-label="色弱模式"
+            ></button>
+          </div>
+
+          <div class="setting-row">
+            <div class="setting-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#hand"></use></svg></div>
+            <div class="setting-info">
+              <strong>左手模式</strong>
+              <span>镜像暂停键与底部工具栏顺序</span>
+            </div>
+            <button
+              type="button"
+              class="switch-btn"
+              role="switch"
+              aria-checked="false"
+              data-checked="false"
+              data-enabled="false"
+              data-setting="leftHandedMode"
+              data-setting-toggle="leftHandedMode"
+              data-toggle="leftHanded"
+              aria-label="左手模式"
+            ></button>
+          </div>
+        </div>
+
+        <div class="settings-danger-zone">
+          <button
+            type="button"
+            class="btn-danger"
+            data-setting-btn="clear-progress"
+            data-action="reset-progress"
+            data-btn="reset-progress"
+          >
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#trash"></use></svg>
+            <span>清除进度</span>
+          </button>
+        </div>
+
+        <!-- Two-step Reset Progress Dialog -->
+        <div
+          class="modal-backdrop reset-confirm-modal"
+          data-modal="resetConfirm"
+          aria-labelledby="reset-dialog-title"
+          role="dialog"
+          aria-modal="true"
+          style="display: none"
+        >
+          <div class="confirm-card">
+            <div class="modal-emblem"><svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#trash"></use></svg></div>
+            <h3 class="modal-title" id="reset-dialog-title">确认清除进度？</h3>
+            <p class="confirm-desc">
+              将清除全部关卡进度、星级与织画碎片，但保留你的音效与辅助设置。
+            </p>
+            <div class="confirm-actions">
+              <button
+                type="button"
+                class="btn-secondary"
+                data-reset-cancel
+                data-confirm-btn="cancel"
+                data-action="cancel-reset"
+                data-btn="cancel"
+              >
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#close"></use></svg>
+                <span>取消</span>
+              </button>
+              <button
+                type="button"
+                class="btn-danger-solid"
+                data-reset-confirm
+                data-confirm-btn="confirm"
+                data-action="confirm-reset"
+                data-btn="confirm"
+              >
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="/preview/icons.svg#trash"></use></svg>
+                <span>确认清除</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script type="module" src="/preview/main.ts"></script>
+  </body>
+</html>

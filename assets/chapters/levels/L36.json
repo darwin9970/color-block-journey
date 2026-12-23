@@ -1,0 +1,268 @@
+{
+  "id": "L36",
+  "chapter": 5,
+  "index": 36,
+  "name": "分批",
+  "theme": "forest_nest",
+  "size": [
+    7,
+    7
+  ],
+  "par": 12,
+  "blocks": [
+    {
+      "id": "b_pink",
+      "color": "pink",
+      "cell": [
+        1,
+        1
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_mint",
+      "color": "mint",
+      "cell": [
+        5,
+        1
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_butter",
+      "color": "butter",
+      "cell": [
+        1,
+        3
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_lav",
+      "color": "lav",
+      "cell": [
+        5,
+        3
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_sky",
+      "color": "sky",
+      "cell": [
+        2,
+        5
+      ],
+      "type": "linked",
+      "linkGroup": "batch_s"
+    },
+    {
+      "id": "b_cream",
+      "color": "cream",
+      "cell": [
+        4,
+        5
+      ],
+      "type": "linked",
+      "linkGroup": "batch_s"
+    }
+  ],
+  "threads": [
+    {
+      "id": "t1",
+      "color": "pink",
+      "style": "single",
+      "through": [
+        "b_pink",
+        "b_lav"
+      ]
+    },
+    {
+      "id": "t2",
+      "color": "mint",
+      "style": "single",
+      "through": [
+        "b_mint",
+        "b_butter"
+      ]
+    }
+  ],
+  "slots": [
+    {
+      "id": "s_sky",
+      "cell": [
+        2,
+        2
+      ],
+      "accepts": "sky"
+    },
+    {
+      "id": "s_cream",
+      "cell": [
+        4,
+        2
+      ],
+      "accepts": "cream"
+    },
+    {
+      "id": "s_pink",
+      "cell": [
+        1,
+        6
+      ],
+      "accepts": "pink"
+    },
+    {
+      "id": "s_lav",
+      "cell": [
+        2,
+        6
+      ],
+      "accepts": "lav"
+    },
+    {
+      "id": "s_mint",
+      "cell": [
+        4,
+        6
+      ],
+      "accepts": "mint"
+    },
+    {
+      "id": "s_butter",
+      "cell": [
+        5,
+        6
+      ],
+      "accepts": "butter"
+    }
+  ],
+  "walls": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "ghosts": [
+    [
+      3,
+      3
+    ]
+  ]
+}

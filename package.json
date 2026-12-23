@@ -1,0 +1,26 @@
+{
+  "name": "color-block-journey",
+  "version": "1.0.0",
+  "private": true,
+  "description": "《色块织旅》Color Block Journey — Cocos Creator 3.8.x 9:16 Puzzle Game",
+  "packageManager": "pnpm@12.21.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "typecheck:core": "tsc -p tsconfig.test.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "validate:levels": "tsx scripts/validate-levels.ts",
+    "validate:project": "node scripts/check-cocos-project.mjs",
+    "preview": "vite --config preview/vite.config.mjs"
+  },
+  "devDependencies": {
+    "@cocos/creator-types": "^3.8.8",
+    "playwright": "^1.65.1",
+    "tsx": "^4.23.15",
+    "typescript": "~5.8.3",
+    "vitest": "^5.1.2"
+  }
+}

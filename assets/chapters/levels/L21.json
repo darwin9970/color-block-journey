@@ -1,0 +1,155 @@
+{
+  "id": "L21",
+  "chapter": 3,
+  "index": 21,
+  "name": "半归",
+  "theme": "butterfly",
+  "size": [
+    5,
+    6
+  ],
+  "par": 8,
+  "blocks": [
+    {
+      "id": "b_pink",
+      "color": "pink",
+      "cell": [
+        0,
+        0
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_mint",
+      "color": "mint",
+      "cell": [
+        4,
+        0
+      ],
+      "type": "normal"
+    },
+    {
+      "id": "b_pre1",
+      "color": "butter",
+      "cell": [
+        2,
+        2
+      ],
+      "type": "normal",
+      "placed": true
+    },
+    {
+      "id": "b_pre2",
+      "color": "lav",
+      "cell": [
+        2,
+        3
+      ],
+      "type": "normal",
+      "placed": true
+    }
+  ],
+  "threads": [
+    {
+      "id": "t1",
+      "color": "pink",
+      "style": "single",
+      "through": [
+        "b_pink",
+        "b_mint"
+      ],
+      "bends": {
+        "0": [
+          [
+            4,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      }
+    }
+  ],
+  "slots": [
+    {
+      "id": "s_butter",
+      "cell": [
+        2,
+        2
+      ],
+      "accepts": "butter"
+    },
+    {
+      "id": "s_lav",
+      "cell": [
+        2,
+        3
+      ],
+      "accepts": "lav"
+    },
+    {
+      "id": "s_pink",
+      "cell": [
+        4,
+        5
+      ],
+      "accepts": "pink"
+    },
+    {
+      "id": "s_mint",
+      "cell": [
+        0,
+        5
+      ],
+      "accepts": "mint"
+    }
+  ],
+  "walls": [
+    [
+      4,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      3,
+      0
+    ]
+  ]
+}

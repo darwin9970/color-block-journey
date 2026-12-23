@@ -1,0 +1,111 @@
+{
+  "id": "D03",
+  "chapter": 0,
+  "index": 3,
+  "name": "日织·双翼",
+  "theme": "daily",
+  "size": [
+    5,
+    5
+  ],
+  "par": 3,
+  "blocks": [
+    {
+      "id": "b_pink",
+      "color": "pink",
+      "cell": [
+        0,
+        0
+      ],
+      "type": "linked",
+      "linkGroup": "dg1"
+    },
+    {
+      "id": "b_mint",
+      "color": "mint",
+      "cell": [
+        1,
+        0
+      ],
+      "type": "linked",
+      "linkGroup": "dg1"
+    },
+    {
+      "id": "b_butter",
+      "color": "butter",
+      "cell": [
+        3,
+        1
+      ],
+      "type": "linked",
+      "linkGroup": "dg2"
+    },
+    {
+      "id": "b_sky",
+      "color": "sky",
+      "cell": [
+        4,
+        1
+      ],
+      "type": "linked",
+      "linkGroup": "dg2"
+    }
+  ],
+  "threads": [],
+  "slots": [
+    {
+      "id": "s_butter",
+      "cell": [
+        0,
+        4
+      ],
+      "accepts": "butter"
+    },
+    {
+      "id": "s_sky",
+      "cell": [
+        1,
+        4
+      ],
+      "accepts": "sky"
+    },
+    {
+      "id": "s_pink",
+      "cell": [
+        3,
+        4
+      ],
+      "accepts": "pink"
+    },
+    {
+      "id": "s_mint",
+      "cell": [
+        4,
+        4
+      ],
+      "accepts": "mint"
+    }
+  ],
+  "walls": [
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      2,
+      4
+    ]
+  ]
+}

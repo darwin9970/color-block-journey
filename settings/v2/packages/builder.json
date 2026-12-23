@@ -1,0 +1,138 @@
+{
+  "__version__": "1.3.9",
+  "common": {
+    "outputName": "wechatgame",
+    "platform": "wechatgame",
+    "mainBundleCompressionType": "merge_dep",
+    "mainBundleIsRemote": false,
+    "debug": false,
+    "md5Cache": false,
+    "sourceMaps": false,
+    "experimentalEraseModules": true,
+    "useSplashScreen": false,
+    "overwriteProjectSettings": {
+      "macroConfig": {
+        "cleanupImageCache": "on"
+      },
+      "includeModules": {
+        "physics": "off",
+        "physics-2d": "off",
+        "gfx-webgl2": "off"
+      }
+    }
+  },
+  "BuildTaskManager": {
+    "taskMap": {
+      "wechatgame-release": {
+        "id": "wechatgame-release",
+        "type": "build",
+        "options": {
+          "name": "color-block-journey",
+          "taskName": "wechatgame-release",
+          "platform": "wechatgame",
+          "outputName": "wechatgame",
+          "buildPath": "project://build",
+          "debug": false,
+          "md5Cache": false,
+          "sourceMaps": false,
+          "mainBundleCompressionType": "merge_dep",
+          "mainBundleIsRemote": false,
+          "experimentalEraseModules": true,
+          "bundleConfigs": [
+            {
+              "root": "db://assets/chapters",
+              "name": "chapters",
+              "compressionType": "subpackage",
+              "isRemote": false
+            },
+            {
+              "root": "db://assets/gallery",
+              "name": "gallery",
+              "compressionType": "subpackage",
+              "isRemote": false
+            }
+          ],
+          "packages": {
+            "wechatgame": {
+              "appid": "wx0000000000000000",
+              "orientation": "portrait",
+              "separateEngine": false,
+              "highPerformanceMode": false,
+              "buildOpenDataContextTemplate": false,
+              "wasmSubpackage": false,
+              "subpackages": [
+                {
+                  "name": "chapters",
+                  "root": "subpackages/chapters"
+                },
+                {
+                  "name": "gallery",
+                  "root": "subpackages/gallery"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "bytedance-mini-game-release": {
+        "id": "bytedance-mini-game-release",
+        "type": "build",
+        "options": {
+          "name": "color-block-journey",
+          "taskName": "bytedance-mini-game-release",
+          "platform": "bytedance-mini-game",
+          "outputName": "bytedance-mini-game",
+          "buildPath": "project://build",
+          "debug": false,
+          "md5Cache": false,
+          "sourceMaps": false,
+          "mainBundleCompressionType": "merge_dep",
+          "mainBundleIsRemote": false,
+          "experimentalEraseModules": true,
+          "bundleConfigs": [
+            {
+              "root": "db://assets/chapters",
+              "name": "chapters",
+              "compressionType": "subpackage",
+              "isRemote": false
+            },
+            {
+              "root": "db://assets/gallery",
+              "name": "gallery",
+              "compressionType": "subpackage",
+              "isRemote": false
+            }
+          ],
+          "packages": {
+            "bytedance-mini-game": {
+              "appid": "tt0000000000000000",
+              "orientation": "portrait",
+              "separateEngine": false,
+              "buildOpenDataContextTemplate": false,
+              "wasmSubpackage": false,
+              "devToolsLaunchMethod": "full",
+              "generatePreloadJsFileList": true,
+              "physX": {
+                "notPackPhysXLibs": true,
+                "multiThread": false,
+                "subThreadCount": 1,
+                "epsilon": 0.0001,
+                "use": false
+              },
+              "subpackages": [
+                {
+                  "name": "chapters",
+                  "root": "subpackages/chapters"
+                },
+                {
+                  "name": "gallery",
+                  "root": "subpackages/gallery"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

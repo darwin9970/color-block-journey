@@ -1,0 +1,19 @@
+{
+  "__version__": "1.0.10",
+  "modules": {
+    "includeModules": [
+      "base",
+      "gfx-webgl",
+      "2d",
+      "ui",
+      "graphics",
+      "mask",
+      "audio",
+      "tween"
+    ],
+    "noDeprecatedFeatures": {
+      "value": true,
+      "version": "3.8.0"
+    }
+  }
+}
